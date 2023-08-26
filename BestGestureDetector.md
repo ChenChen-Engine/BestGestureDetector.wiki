@@ -1,3 +1,24 @@
+## 用法
+
+1. 构造一个手势对象
+```kotlin
+val gesture = BestGestureDetector(this)
+```
+
+2. 给手势对象设置监听
+```kotlin
+//必须设置的监听
+gesture.setOnTouchListener(OnSimpleTouchListener())
+```
+
+3. 接管`onTouchEvent`
+
+```kotlin
+override fun onTouchEvent(event: MotionEvent): Boolean {
+    return gesture.onTouchEvent(event)
+}
+```
+
 ## 快速上手
 一个简单的用法，快速实现缩放、旋转、平移手势
 
@@ -132,3 +153,11 @@ view.offsetLeftAndRight(detector.moveY.toInt())
 **`BestGestureDetector.isEnableDoubleClick`**
 
 设置是否开启双击，`false` 关闭双击，关闭双击后单击的响应会快一点，`true` 开启双击，开启双击后需要等待双击响应时间超时，单击响应就会慢一点
+
+**`BestGestureDetector.isInSingleTapScrollingGiveUpClick`**
+
+设置单击过程移动过就丢弃点击事件。原本单击时不允许移动超过`MotionEvent.ACTION_DOWN`时的多少多少的范围(不记得了)，如果超过这次点击事件就被丢弃。
+
+**`BestGestureDetector.isInDoubleTapScrollingGiveUpClick`**
+
+设置双击过程移动过就丢弃点击事件。原本单击时不允许移动超过`MotionEvent.ACTION_DOWN`时的多少多少的范围(不记得了)，如果超过这次点击事件就被丢弃。
