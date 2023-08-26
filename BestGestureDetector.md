@@ -1,3 +1,6 @@
+## 快速上手
+一个简单的用法，快速实现缩放、旋转、平移手势
+
 ```kotlin
 class GestureView : View {
 
@@ -39,3 +42,5 @@ class GestureView : View {
     }
 }
 ```
+
+## API介绍
