@@ -1,5 +1,3 @@
-# BestGestureDetector
-
 ```kotlin
 class GestureView : View {
 
