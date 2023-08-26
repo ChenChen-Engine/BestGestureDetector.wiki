@@ -2,7 +2,8 @@
 
 1. 构造一个手势对象
 ```kotlin
-val gesture = BestGestureDetector(this)
+//传入需要手势操作的View
+val gesture = BestGestureDetector(view)
 ```
 
 2. 给手势对象设置监听
