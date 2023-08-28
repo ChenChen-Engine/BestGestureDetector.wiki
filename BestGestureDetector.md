@@ -1,3 +1,7 @@
+## 效果
+
+https://github.com/ChenChen-Engine/BestGestureDetector/assets/20476703/dd8f01d3-e58d-484c-9f8d-89c08c3fda14
+
 ## 用法
 
 1. 构造一个手势对象
